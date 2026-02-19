@@ -1,0 +1,28 @@
+.header { margin-bottom: 28px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem; font-weight: 700;
+  background: linear-gradient(135deg, var(--accent), #f0d080);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  margin-bottom: 2px;
+}
+.subtitle { color: var(--text-dim); font-size: 0.9rem; }
+.dateNav {
+  position: relative; display: flex; align-items: center; gap: 8px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 6px 8px;
+}
+.dateNav button {
+  width: 34px; height: 34px; border: none; background: transparent;
+  color: var(--text-dim); cursor: pointer; border-radius: 8px; font-size: 1.1rem;
+  display: flex; align-items: center; justify-content: center; transition: all 0.15s;
+}
+.dateNav button:hover { background: var(--surface-3); color: var(--text); }
+.dateLabel {
+  font-weight: 600; font-size: 0.92rem; min-width: 140px; text-align: center;
+  cursor: pointer; padding: 6px 10px; border-radius: 8px; transition: background 0.15s;
+}
+.dateLabel:hover { background: var(--surface-3); }
+.todayBtn { width: auto !important; padding: 0 12px !important; font-size: 0.78rem !important; font-weight: 600 !important; color: var(--accent) !important; }
+.todayBtn:hover { background: var(--accent-soft) !important; }
+@media (max-width: 600px) { .title { font-size: 1.7rem; } }

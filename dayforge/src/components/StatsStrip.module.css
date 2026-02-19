@@ -1,0 +1,6 @@
+.statsStrip { display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+.statCard { flex: 1; min-width: 110px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+.statVal { font-size: 1.5rem; font-weight: 700; }
+.statLabel { font-size: 0.75rem; color: var(--text-dim); margin-top: 2px; }
+.accent .statVal { color: var(--accent); }
+.success .statVal { color: var(--success); }

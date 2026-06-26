@@ -36,7 +36,7 @@ export default function Header({ currentDate, onDateChange }) {
     <div className={styles.header}>
       <div className={styles.headerLeft}>
         <h1 className={styles.title}>Dayforge</h1>
-        <p className={styles.subtitle}>Plan your day, hour by hour. Drag tasks to reschedule.</p>
+        <p className={styles.subtitle}>Plan your day, hour by hour. Drag tasks to reschedule — long-press to pick one up on mobile.</p>
       </div>
       <div className={styles.dateNav}>
         <button onClick={() => onDateChange(offsetDate(currentDate, -1))}>‹</button>

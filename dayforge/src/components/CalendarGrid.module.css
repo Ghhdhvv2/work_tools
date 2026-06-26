@@ -44,10 +44,20 @@
 .tiny .taskName { font-size: 0.75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tiny .taskMeta { display: none; }
 .tiny { padding: 3px 10px; flex-direction: row; align-items: center; }
-.resizeHandle { position: absolute; bottom: 0; left: 0; right: 0; height: 8px; cursor: ns-resize; z-index: 4; border-radius: 0 0 10px 10px; }
+.resizeHandle { position: absolute; bottom: 0; left: 0; right: 0; height: 8px; cursor: ns-resize; z-index: 4; border-radius: 0 0 10px 10px; touch-action: none; }
 .resizeHandle::after { content: ''; position: absolute; bottom: 3px; left: 50%; transform: translateX(-50%); width: 24px; height: 3px; border-radius: 2px; background: rgba(255,255,255,0.15); opacity: 0; transition: opacity 0.15s; }
 .taskBlock:hover .resizeHandle::after { opacity: 1; }
 @media (max-width: 600px) {
   .calendarGrid { margin-left: 48px; }
   .hourLabel { font-size: 0.7rem; right: calc(100% + 8px); }
+}
+
+/* Touch devices have no hover, so reveal the controls permanently and make
+   them big enough to tap reliably (~44px target where space allows). */
+@media (hover: none), (pointer: coarse) {
+  .taskActions { opacity: 1; }
+  .iconBtn { width: 34px; height: 34px; font-size: 0.95rem; background: rgba(0,0,0,0.45); }
+  .resizeHandle { height: 18px; }
+  .resizeHandle::after { opacity: 1; bottom: 6px; width: 30px; }
+  .taskBlock:active { box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
 }
